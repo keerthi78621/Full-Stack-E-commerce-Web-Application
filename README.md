@@ -37,59 +37,54 @@ H2 (used earlier for testing)
 
 # ✨ Features Implemented
 🛍️ Product Management
-Add new products with image upload
-Update product details
-Delete products
-View all products
-View product by ID
+* Add new products with image upload
+* Update product details
+* Delete products
+* View all products
+* View product by ID
 
 # 🖼️ Image Handling
-Product images uploaded from frontend
-Images stored in backend as BLOB
-Images fetched via REST API
+* Product images uploaded from frontend
+* Images stored in backend as BLOB
+* Images fetched via REST API
 
 # 📦 Stock Management
-Each product has stock quantity
-Add to Cart limited by available stock
-Out of Stock shown when quantity is zero
-Button disabled for unavailable products
+* Each product has stock quantity
+* Add to Cart limited by available stock
+* Out of Stock shown when quantity is zero
+* Button disabled for unavailable products
 
 # 🛒 Cart Functionality
-Add products to cart
-Increase/decrease quantity
-Remove product from cart
-Cart stored using Local Storage
+* Add products to cart
+* Increase/decrease quantity
+* Remove product from cart
+* Cart stored using Local Storage
 
 # 📡 REST API Endpoints
-GET /api/products (Fetch all products)
-GET /api/product/{id} (Get product by ID)
-POST /api/product (Add new product)
-PUT /api/product/{id} (Update product)
-DELETE /api/product/{id} (Delete product)
+* GET /api/products (Fetch all products)
+* GET /api/product/{id} (Get product by ID)
+* POST /api/product (Add new product)
+* PUT /api/product/{id} (Update product)
+* DELETE /api/product/{id} (Delete product)
 
 # ⚙️ Backend Setup
 🔹 Database Configuration
 Update your application.properties with your MySQL URL, username, and password.
 
 # 🔹 Run Backend
-Step one: cd Ecommerce-Backend
-Step two: mvn spring-boot:run
+* Step one: cd Ecommerce-Backend
+* Step two: mvn spring-boot:run
 
 # ⚙️ Frontend Setup
 🔹 Install Dependencies
-Step one: cd Ecommerce-Frontend
-Step two: npm install
+* Step one: cd Ecommerce-Frontend
+* Step two: npm install
 
 🔹 Run Frontend
-Step one: npm run dev
+* Step one: npm run dev
 
 # 💾 Data Persistence
-Product data is stored in MySQL
-Data remains available after server restart
-Cart data stored in browser Local Storage
+* Product data is stored in MySQL
+* Data remains available after server restart
+* Cart data stored in browser Local Storage
 
-# 🧪 Learning Outcomes
-REST API development
-React Context API
-File upload handling
-Database persistence
