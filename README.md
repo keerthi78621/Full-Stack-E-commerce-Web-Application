@@ -12,28 +12,28 @@ Handle real-world features like cart, stock, images, and persistence
 
 # 🧰 Tech Stack
 # 🔹 Frontend
-ReactJS
-Vite
-JavaScript (ES6+)
-HTML5 & CSS3
-Bootstrap
-Axios
+ReactJS,
+Vite,
+JavaScript (ES6+),
+HTML5 & CSS3,
+Bootstrap,
+Axios.
 
 # 🔹 Backend
-Java 17+
-Spring Boot
-Spring Data JPA
-RESTful APIs
-Maven
+Java 17+,
+Spring Boot,
+Spring Data JPA,
+RESTful APIs,
+Maven.
 
 # 🔹 Database
-MySQL (for permanent storage)
+MySQL (for permanent storage),
 H2 (used earlier for testing)
 
 # 📁 Project Structure
-SpringBoot-Reactjs-Ecommerce
-Ecommerce-Backend (controller, service, repository, model)
-Ecommerce-Frontend (components, Context, assets)
+* SpringBoot-Reactjs-Ecommerce
+* Ecommerce-Backend (controller, service, repository, model)
+* Ecommerce-Frontend (components, Context, assets)
 
 # ✨ Features Implemented
 🛍️ Product Management
